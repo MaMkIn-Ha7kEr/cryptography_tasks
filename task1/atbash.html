@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Атбаш</title>
+    <link rel="stylesheet" href="atbash.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="breadcrumb">&larr; Назад</a>
+            <h1>Шифр Атбаш</h1>
+        </header>
+        <main>
+            <div class="input-group">
+                <label for="inputText">Текст</label>
+                <textarea id="inputText" placeholder="Введите текст для обработки..."></textarea>
+            </div>
+            <div class="controls">
+                <button id="encryptBtn">Зашифровать</button>
+                <button id="decryptBtn">Расшифровать</button>
+            </div>
+            <div class="output-group">
+                <label>Результат</label>
+                <div id="outputText" class="output-box"></div>
+            </div>
+        </main>
+    </div>
+    <script src="atbash.js"></script>
+</body>
+</html>

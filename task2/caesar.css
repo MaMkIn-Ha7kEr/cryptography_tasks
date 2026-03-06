@@ -1,0 +1,13 @@
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background-color: #f6f8fa; color: #24292f; margin: 0; padding: 20px; }
+.container { max-width: 800px; margin: 0 auto; background: #ffffff; border: 1px solid #d0d7de; border-radius: 6px; padding: 24px; }
+header { margin-bottom: 24px; border-bottom: 1px solid #d0d7de; padding-bottom: 16px; }
+.breadcrumb { color: #0969da; text-decoration: none; font-size: 14px; }
+h1 { margin: 8px 0 0; font-size: 24px; }
+.settings-group, .input-group, .output-group { margin-bottom: 20px; }
+label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 14px; }
+input[type="number"] { width: 100%; max-width: 200px; padding: 8px 12px; border: 1px solid #d0d7de; border-radius: 6px; font-size: 14px; }
+textarea, .output-box { width: 100%; box-sizing: border-box; padding: 12px; border: 1px solid #d0d7de; border-radius: 6px; font-family: monospace; font-size: 14px; min-height: 150px; resize: vertical; }
+.output-box { background-color: #f6f8fa; white-space: pre-wrap; word-break: break-all; }
+.controls { display: flex; gap: 12px; margin-bottom: 20px; }
+button { padding: 8px 16px; background-color: #2da44e; color: #ffffff; border: 1px solid rgba(27,31,35,0.15); border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 14px; }
+button:hover { background-color: 2c974b; }

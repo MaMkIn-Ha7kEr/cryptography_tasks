@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Цезарь</title>
+    <link rel="stylesheet" href="caesar.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="breadcrumb">&larr; Назад</a>
+            <h1>Шифр Цезаря</h1>
+        </header>
+        <main>
+            <div class="settings-group">
+                <label for="shiftKey">Сдвиг (ключ)</label>
+                <input type="number" id="shiftKey" value="3" placeholder="Например: 3, -5, 100">
+            </div>
+            <div class="input-group">
+                <label for="inputText">Текст</label>
+                <textarea id="inputText" placeholder="Введите текст..."></textarea>
+            </div>
+            <div class="controls">
+                <button id="encryptBtn">Зашифровать</button>
+                <button id="decryptBtn">Расшифровать</button>
+            </div>
+            <div class="output-group">
+                <label>Результат</label>
+                <div id="outputText" class="output-box"></div>
+            </div>
+        </main>
+    </div>
+    <script src="caesar.js"></script>
+</body>
+</html>
